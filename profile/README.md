@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Drop the Ketiv wordmark here. Recommended: SVG, ~280px wide, transparent background. -->
-<img src="./assets/ketiv-wordmark.svg" alt="KETIV" width="280" />
+<!-- KETIV wordmark — rendered at ~280px wide. -->
+<img src="./assets/KETIV%20Logo%20Red.png" alt="KETIV" width="280" />
 
 ### Digital manufacturing solutions for the people who build real things.
 
